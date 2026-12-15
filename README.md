@@ -1,5 +1,8 @@
 # Journaler Landing Page
 
+> [!WARNING]
+> **This project is no longer maintained.** Journaler is retired and this repository is archived. The site stays online as it is, but it won't be updated.
+
 Landing page for [Journaler](https://github.com/davidglassman/journaler), a writing app.
 
 ## Tech Stack
